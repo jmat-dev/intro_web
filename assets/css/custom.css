@@ -1,0 +1,16 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  margin: 2rem;
+  background-color: #fafafa;
+  color: #222;
+}
+
+h1, h2, h3 {
+  color: #004080;
+}
+
+.navbar {
+  background-color: #004080;
+  color: white;
+}

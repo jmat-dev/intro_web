@@ -1,0 +1,42 @@
+---
+title: "Introduction to Web Programming"
+format: 
+  html:
+    theme: default
+    css: assets/css/custom.css
+site:
+  type: website
+  title: "Intro to Web Programming"
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Modules
+        href: "#modules"
+    right:
+      - text: Resources
+        href: "#resources"
+      - text: Contact
+        href: "#contact"
+---
+
+# Introduction
+
+Welcome to **Introduction to Web Programming**.  
+This single-file site contain course description, four modules, activities and resources.
+
+# Course outcomes
+
+- Understand how web and client–server model work.  
+- Build semantic HTML pages and responsive CSS layouts.  
+- Add interactivity with JavaScript and DOM.  
+- Deploy small static site.
+
+# Modules {#modules}
+
+## Module I — Web Fundamentals
+... (trimmed for brevity, will include later)
+
+## Module II — HTML
+## Module III — CSS
+## Module IV — JavaScript
